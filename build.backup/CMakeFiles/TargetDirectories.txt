@@ -1,0 +1,3 @@
+/home/manou/dev/s5/MonBowling/build/CMakeFiles/BowlingGame.dir
+/home/manou/dev/s5/MonBowling/build/CMakeFiles/edit_cache.dir
+/home/manou/dev/s5/MonBowling/build/CMakeFiles/rebuild_cache.dir

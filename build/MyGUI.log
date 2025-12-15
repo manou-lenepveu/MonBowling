@@ -1,0 +1,67 @@
+23:08:29  |  Platform  |  Info  |  * Initialise: DataManager  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreDataManager.cpp  |  19
+23:08:29  |  Platform  |  Info  |  DataManager successfully initialized  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreDataManager.cpp  |  27
+23:08:29  |  Platform  |  Info  |  * Initialise: RenderManager  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreRenderManager.cpp  |  33
+23:08:29  |  Platform  |  Info  |  * OgreRenderManager::registerShader(): Default  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreRenderManager.cpp  |  454
+23:08:29  |  Platform  |  Info  |  RenderManager successfully initialized  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreRenderManager.cpp  |  64
+23:08:29  |  Core  |  Info  |  * Initialise: Gui  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_Gui.cpp  |  44
+23:08:29  |  Core  |  Info  |  * MyGUI version 3.4.4  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_Gui.cpp  |  46
+23:08:29  |  Core  |  Info  |  * Initialise: ResourceManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  31
+23:08:29  |  Core  |  Info  |  ResourceManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  39
+23:08:29  |  Core  |  Info  |  * Initialise: LayerManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LayerManager.cpp  |  32
+23:08:29  |  Core  |  Info  |  LayerManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LayerManager.cpp  |  40
+23:08:29  |  Core  |  Info  |  * Initialise: WidgetManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_WidgetManager.cpp  |  51
+23:08:29  |  Core  |  Info  |  WidgetManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_WidgetManager.cpp  |  82
+23:08:29  |  Core  |  Info  |  * Initialise: InputManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_InputManager.cpp  |  34
+23:08:29  |  Core  |  Info  |  InputManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_InputManager.cpp  |  57
+23:08:29  |  Core  |  Info  |  * Initialise: SubWidgetManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_SubWidgetManager.cpp  |  35
+23:08:29  |  Core  |  Info  |  SubWidgetManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_SubWidgetManager.cpp  |  55
+23:08:29  |  Core  |  Info  |  * Initialise: SkinManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_SkinManager.cpp  |  35
+23:08:29  |  Core  |  Info  |  SkinManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_SkinManager.cpp  |  46
+23:08:29  |  Core  |  Info  |  * Initialise: FontManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  31
+23:08:29  |  Core  |  Info  |  FontManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  42
+23:08:29  |  Core  |  Info  |  * Initialise: ControllerManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ControllerManager.cpp  |  32
+23:08:29  |  Core  |  Info  |  ControllerManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ControllerManager.cpp  |  41
+23:08:29  |  Core  |  Info  |  * Initialise: PointerManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_PointerManager.cpp  |  38
+23:08:29  |  Core  |  Info  |  PointerManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_PointerManager.cpp  |  58
+23:08:29  |  Core  |  Info  |  * Initialise: ClipboardManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ClipboardManager.cpp  |  31
+23:08:29  |  Core  |  Info  |  ClipboardManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ClipboardManager.cpp  |  38
+23:08:29  |  Core  |  Info  |  * Initialise: LayoutManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LayoutManager.cpp  |  27
+23:08:29  |  Core  |  Info  |  LayoutManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LayoutManager.cpp  |  35
+23:08:29  |  Core  |  Info  |  * Initialise: DynLibManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_DynLibManager.cpp  |  25
+23:08:29  |  Core  |  Info  |  DynLibManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_DynLibManager.cpp  |  29
+23:08:29  |  Core  |  Info  |  * Initialise: PluginManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_PluginManager.cpp  |  28
+23:08:29  |  Core  |  Info  |  PluginManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_PluginManager.cpp  |  33
+23:08:29  |  Core  |  Info  |  * Initialise: LanguageManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LanguageManager.cpp  |  29
+23:08:29  |  Core  |  Info  |  LanguageManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LanguageManager.cpp  |  34
+23:08:29  |  Core  |  Info  |  * Initialise: FactoryManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FactoryManager.cpp  |  24
+23:08:29  |  Core  |  Info  |  FactoryManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FactoryManager.cpp  |  26
+23:08:29  |  Core  |  Info  |  * Initialise: ToolTipManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ToolTipManager.cpp  |  26
+23:08:29  |  Core  |  Info  |  ToolTipManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ToolTipManager.cpp  |  38
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_GeneratedFonts.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_Fonts.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSansFont_15' using texture size 128 x 256.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSansFont_15' using real height 17 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-20' using texture size 256 x 512.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-20' using real height 32 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-24' using texture size 256 x 512.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-24' using real height 38 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-28' using texture size 512 x 256.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-28' using real height 44 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-30-Bold' using texture size 512 x 512.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-30-Bold' using real height 48 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-32' using texture size 512 x 512.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-32' using real height 51 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-48-Bold' using texture size 512 x 1024.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-48-Bold' using real height 76 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-60-Bold' using texture size 1024 x 1024.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+23:08:29  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSans-60-Bold' using real height 94 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_CommonSkins.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_BlueWhiteTheme.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_BlueWhiteImages.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_BlueWhiteSkins.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_BlueWhiteTemplates.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_PointerImages.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_Pointers.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_Layers.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Load ini file 'MyGUI_Settings.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+23:08:29  |  Core  |  Info  |  Gui successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_Gui.cpp  |  93

@@ -1,0 +1,86 @@
+#ifndef APPLICATION_H
+#define APPLICATION_H
+
+#include <OgreApplicationContext.h>
+#include <OgreSceneManager.h>
+#include <OgreCamera.h>
+#include <OgreRoot.h>
+#include <OgreRTShaderSystem.h>
+#include <OgreInput.h>
+#include <OgreFrameListener.h>
+#include <OgreOverlay.h>
+#include <OgreOverlayManager.h>
+#include <OgreOverlayContainer.h>
+#include <OgreOverlaySystem.h>
+#include <iostream>
+#include <OgreTimer.h>
+#include <memory> // Pour std::unique_ptr
+
+#include "../../include/objects/BowlingBall.h"
+#include "../../include/objects/BowlingLane.h"
+#include "../../include/managers/AudioManager.h"
+#include "../../include/managers/MyGUIManager.h"
+
+#include <fmod.hpp>
+#include <fmod_errors.h>
+
+// Utilisation de l'espace de noms OgreBites pour simplifier
+namespace OgreBites {
+    class KeyboardEvent;
+    class MouseButtonEvent;
+    class MouseMotionEvent;
+}
+
+class Application : public OgreBites::ApplicationContext, public OgreBites::InputListener {
+    private:
+        // Gestionnaire de scène
+        Ogre::SceneManager* scene;
+
+        // Caméra
+        Ogre::Camera* camera;
+        Ogre::SceneNode* cameraNode;
+        Ogre::OverlaySystem* overlaySystem; // Semble non utilisé directement ici
+
+        // Piste de bowling
+        std::unique_ptr<BowlingLane> lane;
+
+        // Boule de bowling
+        std::unique_ptr<BowlingBall> ball;
+
+        MyGUIManager* ui;
+
+    public:
+        Application();
+        virtual ~Application() override; // Utiliser override pour les destructeurs virtuels
+
+        // Configuration de l'application
+        virtual void setup() override;
+
+        // Création de la scène
+        void createScene();
+
+        // Configuration de la physique
+        void setupPhysics();
+
+        // --- Méthodes héritées de OgreBites::ApplicationContext ---
+        // Note: shutdown est aussi dans ApplicationContext
+        //virtual void shutdown() override; 
+
+        virtual bool frameRenderingQueued(const Ogre::FrameEvent& evt) override;
+
+        // Gestion des événements clavier
+        virtual bool keyPressed(const OgreBites::KeyboardEvent& evt) override;
+        virtual bool keyReleased(const OgreBites::KeyboardEvent& evt) override;
+
+        // Gestion des événements souris
+        virtual bool mousePressed(const OgreBites::MouseButtonEvent& evt) override;
+        virtual bool mouseMoved(const OgreBites::MouseMotionEvent& evt) override;
+        virtual bool mouseReleased(const OgreBites::MouseButtonEvent& evt) override;
+
+        // --- Méthodes héritées de OgreBites::WindowListener (via ApplicationContext) --- 
+        virtual void windowClosed(Ogre::RenderWindow* rw) override; 
+
+};
+
+#endif 
+

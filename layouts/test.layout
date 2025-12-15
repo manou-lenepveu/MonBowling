@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MyGUI type="Layout" version="3.2.0">
+    <Widget type="ImageBox" skin="ImageBox" position_real="-0.0830078125 -0.0439453125 1.1181640625 1.09375" layer="Back">
+        <Property key="ImageTexture" value="bendigo-bowling-centre (1).jpg"/>
+    </Widget>
+    <CodeGeneratorSettings/>
+</MyGUI>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MyGUI type="Layout" version="3.2.0">
+    <Widget type="ImageBox" skin="ImageBox" position_real="0 0 1.00390625 1.09375" layer="Back">
+        <Property key="ImageTexture" value="bowling.jpeg"/>
+    </Widget>
+    <CodeGeneratorSettings/>
+</MyGUI>

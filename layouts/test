@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MyGUI type="Layout" version="3.2.0">
+    <Widget type="ImageBox" skin="ImageBox" position="85 65 550 280">
+        <Property key="ImageTexture" value="bowling1.jpg"/>
+    </Widget>
+    <Widget type="Button" skin="Button" position="150 410 425 160" name="[BOUTTON]">
+        <Property key="Caption" value="HALLO"/>
+    </Widget>
+    <CodeGeneratorSettings/>
+</MyGUI>

@@ -1,0 +1,79 @@
+10:48:26  |  Platform  |  Info  |  * Initialise: DataManager  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreDataManager.cpp  |  19
+10:48:26  |  Platform  |  Info  |  DataManager successfully initialized  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreDataManager.cpp  |  27
+10:48:26  |  Platform  |  Info  |  * Initialise: RenderManager  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreRenderManager.cpp  |  33
+10:48:26  |  Platform  |  Info  |  * OgreRenderManager::registerShader(): Default  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreRenderManager.cpp  |  454
+10:48:26  |  Platform  |  Info  |  RenderManager successfully initialized  |  /home/mit/Ogre/git/projet/MonBowling/external/mygui-master/Platforms/Ogre/OgrePlatform/src/MyGUI_OgreRenderManager.cpp  |  64
+10:48:26  |  Core  |  Info  |  * Initialise: Gui  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_Gui.cpp  |  44
+10:48:26  |  Core  |  Info  |  * MyGUI version 3.4.4  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_Gui.cpp  |  46
+10:48:26  |  Core  |  Info  |  * Initialise: ResourceManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  31
+10:48:26  |  Core  |  Info  |  ResourceManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  39
+10:48:26  |  Core  |  Info  |  * Initialise: LayerManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LayerManager.cpp  |  32
+10:48:26  |  Core  |  Info  |  LayerManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LayerManager.cpp  |  40
+10:48:26  |  Core  |  Info  |  * Initialise: WidgetManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_WidgetManager.cpp  |  51
+10:48:26  |  Core  |  Info  |  WidgetManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_WidgetManager.cpp  |  82
+10:48:26  |  Core  |  Info  |  * Initialise: InputManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_InputManager.cpp  |  34
+10:48:26  |  Core  |  Info  |  InputManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_InputManager.cpp  |  57
+10:48:26  |  Core  |  Info  |  * Initialise: SubWidgetManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_SubWidgetManager.cpp  |  35
+10:48:26  |  Core  |  Info  |  SubWidgetManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_SubWidgetManager.cpp  |  55
+10:48:26  |  Core  |  Info  |  * Initialise: SkinManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_SkinManager.cpp  |  35
+10:48:26  |  Core  |  Info  |  SkinManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_SkinManager.cpp  |  46
+10:48:26  |  Core  |  Info  |  * Initialise: FontManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  31
+10:48:26  |  Core  |  Info  |  FontManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  42
+10:48:26  |  Core  |  Info  |  * Initialise: ControllerManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ControllerManager.cpp  |  32
+10:48:26  |  Core  |  Info  |  ControllerManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ControllerManager.cpp  |  41
+10:48:26  |  Core  |  Info  |  * Initialise: PointerManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_PointerManager.cpp  |  38
+10:48:26  |  Core  |  Info  |  PointerManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_PointerManager.cpp  |  58
+10:48:26  |  Core  |  Info  |  * Initialise: ClipboardManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ClipboardManager.cpp  |  31
+10:48:26  |  Core  |  Info  |  ClipboardManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ClipboardManager.cpp  |  38
+10:48:26  |  Core  |  Info  |  * Initialise: LayoutManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LayoutManager.cpp  |  27
+10:48:26  |  Core  |  Info  |  LayoutManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LayoutManager.cpp  |  35
+10:48:26  |  Core  |  Info  |  * Initialise: DynLibManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_DynLibManager.cpp  |  25
+10:48:26  |  Core  |  Info  |  DynLibManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_DynLibManager.cpp  |  29
+10:48:26  |  Core  |  Info  |  * Initialise: PluginManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_PluginManager.cpp  |  28
+10:48:26  |  Core  |  Info  |  PluginManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_PluginManager.cpp  |  33
+10:48:26  |  Core  |  Info  |  * Initialise: LanguageManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LanguageManager.cpp  |  29
+10:48:26  |  Core  |  Info  |  LanguageManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_LanguageManager.cpp  |  34
+10:48:26  |  Core  |  Info  |  * Initialise: FactoryManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FactoryManager.cpp  |  24
+10:48:26  |  Core  |  Info  |  FactoryManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FactoryManager.cpp  |  26
+10:48:26  |  Core  |  Info  |  * Initialise: ToolTipManager  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ToolTipManager.cpp  |  26
+10:48:26  |  Core  |  Info  |  ToolTipManager successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ToolTipManager.cpp  |  38
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_GeneratedFonts.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_Fonts.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSansFont_15' using texture size 128 x 256.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  745
+10:48:26  |  Core  |  Info  |  ResourceTrueTypeFont: Font 'DejaVuSansFont_15' using real height 17 pixels.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceTrueTypeFont.cpp  |  749
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_CommonSkins.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_BlueWhiteTheme.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_BlueWhiteImages.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_BlueWhiteSkins.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_BlueWhiteTemplates.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_PointerImages.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_Pointers.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_Layers.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Load ini file 'MyGUI_Settings.xml'  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_ResourceManager.cpp  |  115
+10:48:26  |  Core  |  Info  |  Gui successfully initialized  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_Gui.cpp  |  93
+10:48:26  |  Core  |  Error  |  Font 'Arial' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-20' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'Arial' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-20' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:26  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:27  |  Core  |  Error  |  Font 'DejaVuSans-42' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:27  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:27  |  Core  |  Error  |  Font 'DejaVuSans-16' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:27  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:27  |  Core  |  Error  |  Font 'DejaVuSans-16' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:27  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:27  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:27  |  Core  |  Error  |  Font 'DejaVuSans-16' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:41  |  Core  |  Error  |  Font 'Arial' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:41  |  Core  |  Error  |  Font 'DejaVuSans-20' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:41  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:41  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:41  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101
+10:48:41  |  Core  |  Error  |  Font 'DejaVuSans-18' not found. Replaced with default font.  |  /home/manou/dev/s5/mygui/MyGUIEngine/src/MyGUI_FontManager.cpp  |  101

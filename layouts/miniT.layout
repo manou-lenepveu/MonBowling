@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MyGUI type="Layout" version="3.2.0">
+    <!-- Panneau principal de connexion -->
+    <Widget type="Window" skin="Default" position="0 0 1200 800" name="LoginWindow">
+        <Property key="Caption" value="Bowling Championship - Connexion"/>
+        <Property key="Snap" value="true"/>
+        <Property key="MinSize" value="600 450"/>
+        
+        <!-- Image de fond/logo -->
+        <!-- Assurez-vous que "bowling_logo.png" est correctement configuré comme ressource MyGUI -->
+        <Widget type="ImageBox" skin="ImageBox" position="300 20 200 100" name="LogoImage">
+            <Property key="ImageTexture" value="bowling1.jpg"/>
+        </Widget>
+        
+        <!-- Panneau principal avec onglets -->
+        <Widget type="TabControl" skin="Default" position="50 140 700 400" name="LoginTabControl">
+            
+            <!-- Onglet Connexion -->
+            <Widget type="TabItem" skin="Default" position="0 0 680 350" name="LoginTab">
+                <Property key="Caption" value="Se connecter"/>
+                
+                <!-- Titre -->
+                <Widget type="TextBox" skin="Default" position="250 20 180 30" name="LoginTitle">
+                    <Property key="Caption" value="Connexion joueur"/>
+                    <Property key="FontName" value="Default"/>
+                    <Property key="FontHeight" value="18"/>
+                    <Property key="TextAlign" value="Center"/>
+                </Widget>
+                
+                <!-- Champ nom d'utilisateur -->
+                <Widget type="TextBox" skin="Default" position="150 80 100 25" name="UsernameLabel">
+                    <Property key="Caption" value="Nom d'utilisateur:"/>
+                    <Property key="TextAlign" value="Right VCenter"/>
+                </Widget>
+                
+                <Widget type="EditBox" skin="Default" position="270 80 200 25" name="UsernameEdit">
+                    <Property key="MaxTextLength" value="20"/>
+                </Widget>
+                
+                <!-- Champ mot de passe -->
+                <Widget type="TextBox" skin="Default" position="150 120 100 25" name="PasswordLabel">
+                    <Property key="Caption" value="Mot de passe:"/>
+                    <Property key="TextAlign" value="Right VCenter"/>
+                </Widget>
+                
+                <Widget type="EditBox" skin="Default" position="270 120 200 25" name="PasswordEdit">
+                    <Property key="PasswordChar" value="*"/>
+                    <Property key="MaxTextLength" value="30"/>
+                </Widget>
+                
+                <!-- Case à cocher "Se souvenir de moi" -->
+                <Widget type="Button" skin="Default" position="270 160 150 25" name="RememberCheckBox">
+                    <Property key="Caption" value="Se souvenir de moi"/>
+                </Widget>
+                
+                <!-- Boutons -->
+                <Widget type="Button" skin="Default" position="200 210 100 35" name="LoginButton">
+                    <Property key="Caption" value="Se connecter"/>
+                </Widget>
+                
+                <Widget type="Button" skin="Default" position="320 210 100 35" name="ForgotPasswordButton">
+                    <Property key="Caption" value="Mot de passe oublié"/>
+                </Widget>
+                
+                <!-- Message d'erreur -->
+                <Widget type="TextBox" skin="Default" position="150 260 320 25" name="LoginErrorMessage">
+                    <Property key="Caption" value=""/>
+                    <Property key="TextColour" value="1.0 0.2 0.2"/>
+                    <Property key="TextAlign" value="Center"/>
+                    <Property key="Visible" value="false"/>
+                </Widget>
+                
+            </Widget>
+            
+            <!-- Onglet Inscription -->
+            <Widget type="TabItem" skin="Default" position="0 0 680 350" name="RegisterTab">
+                <Property key="Caption" value="Créer un compte"/>
+                
+                <!-- Titre -->
+                <Widget type="TextBox" skin="Default" position="250 10 180 30" name="RegisterTitle">
+                    <Property key="Caption" value="Nouveau joueur"/>
+                    <Property key="FontName" value="Default"/>
+                    <Property key="FontHeight" value="18"/>
+                    <Property key="TextAlign" value="Center"/>
+                </Widget>
+                
+                <!-- Nom d'utilisateur -->
+                <Widget type="TextBox" skin="Default" position="120 50 120 25" name="RegUsernameLabel">
+                    <Property key="Caption" value="Nom d'utilisateur:"/>
+                    <Property key="TextAlign" value="Right VCenter"/>
+                </Widget>
+                
+                <Widget type="EditBox" skin="Default" position="250 50 200 25" name="RegUsernameEdit">
+                    <Property key="MaxTextLength" value="20"/>
+                </Widget>
+                
+                <!-- Email -->
+                <Widget type="TextBox" skin="Default" position="120 85 120 25" name="EmailLabel">
+                    <Property key="Caption" value="Email:"/>
+                    <Property key="TextAlign" value="Right VCenter"/>
+                </Widget>
+                
+                <Widget type="EditBox" skin="Default" position="250 85 200 25" name="EmailEdit">
+                    <Property key="MaxTextLength" value="50"/>
+                </Widget>
+                
+                <!-- Mot de passe -->
+                <Widget type="TextBox" skin="Default" position="120 120 120 25" name="RegPasswordLabel">
+                    <Property key="Caption" value="Mot de passe:"/>
+                    <Property key="TextAlign" value="Right VCenter"/>
+                </Widget>
+                
+                <Widget type="EditBox" skin="Default" position="250 120 200 25" name="RegPasswordEdit">
+                    <Property key="PasswordChar" value="*"/>
+                    <Property key="MaxTextLength" value="30"/>
+                </Widget>
+                
+                <!-- Confirmation mot de passe -->
+                <Widget type="TextBox" skin="Default" position="120 155 120 25" name="ConfirmPasswordLabel">
+                    <Property key="Caption" value="Confirmer:"/>
+                    <Property key="TextAlign" value="Right VCenter"/>
+                </Widget>
+                
+                <Widget type="EditBox" skin="Default" position="250 155 200 25" name="ConfirmPasswordEdit">
+                    <Property key="PasswordChar" value="*"/>
+                    <Property key="MaxTextLength" value="30"/>
+                </Widget>
+                
+                <!-- Sélection d'avatar -->
+                <Widget type="TextBox" skin="Default" position="120 190 120 25" name="AvatarLabel">
+                    <Property key="Caption" value="Avatar:"/>
+                    <Property key="TextAlign" value="Right VCenter"/>
+                </Widget>
+                
+                <Widget type="ComboBox" skin="Default" position="250 190 200 25" name="AvatarComboBox">
+                    <Property key="AddItem" value="Joueur classique"/>
+                    <Property key="AddItem" value="Pro du bowling"/>
+                    <Property key="AddItem" value="Champion"/>
+                    <Property key="AddItem" value="Débutant"/>
+                </Widget>
+                
+                <!-- Bouton d'inscription -->
+                <Widget type="Button" skin="Default" position="290 235 100 35" name="RegisterButton">
+                    <Property key="Caption" value="Créer le compte"/>
+                </Widget>
+                
+                <!-- Message d'erreur/succès -->
+                <Widget type="TextBox" skin="Default" position="150 280 320 25" name="RegisterMessage">
+                    <Property key="Caption" value=""/>
+                    <Property key="TextAlign" value="Center"/>
+                    <Property key="Visible" value="false"/>
+                </Widget>
+                
+            </Widget>
+            
+        </Widget>
+        
+        <!-- Boutons de navigation -->
+        <Widget type="Button" skin="Default" position="50 550 100 30" name="GuestPlayButton">
+            <Property key="Caption" value="Jouer en invité"/>
+        </Widget>
+        
+        <Widget type="Button" skin="Default" position="650 550 100 30" name="ExitButton">
+            <Property key="Caption" value="Quitter"/>
+        </Widget>
+        
+    </Widget>
+    
+</MyGUI>
+

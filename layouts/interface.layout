@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MyGUI type="Layout" version="3.2.0">
+    <Widget type="ImageBox" skin="ImageBox" position="10 10 1000 700">
+        <Property key="ImageTexture" value="jungle.jpg"/>
+        <!-- Titre de l'animation -->
+        <Widget type="TextBox" skin="TextBox" position="250 20 500 50" name="animationTitle">
+            <Property key="Caption" value="Quelle animation allons-nous changer ?"/>
+            <Property key="FontHeight" value="24"/>
+            <Property key="TextColour" value="0.9 0.9 0.9"/>
+            <Property key="TextAlign" value="Center"/>
+        </Widget>
+
+        <!-- Boutons A-R -->
+        <Widget type="ScrollView" skin="ScrollView" position="20 80 400 400" name="buttonsARScroll">
+            <Property key="CanvasSize" value="380 800"/>
+            <Property key="VScrollVisible" value="true"/>
+            <Property key="HScrollVisible" value="false"/>
+            <Widget type="Button" skin="Button" position="10 10 100 30" name="buttonA">
+                <Property key="Caption" value="A"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 50 100 30" name="buttonB">
+                <Property key="Caption" value="B"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 90 100 30" name="buttonC">
+                <Property key="Caption" value="C"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 130 100 30" name="buttonD">
+                <Property key="Caption" value="D"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 170 100 30" name="buttonE">
+                <Property key="Caption" value="E"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 210 100 30" name="buttonF">
+                <Property key="Caption" value="F"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 250 100 30" name="buttonG">
+                <Property key="Caption" value="G"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 290 100 30" name="buttonH">
+                <Property key="Caption" value="H"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 330 100 30" name="buttonI">
+                <Property key="Caption" value="I"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 370 100 30" name="buttonJ">
+                <Property key="Caption" value="J"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 410 100 30" name="buttonK">
+                <Property key="Caption" value="K"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 450 100 30" name="buttonL">
+                <Property key="Caption" value="L"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 490 100 30" name="buttonM">
+                <Property key="Caption" value="M"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 530 100 30" name="buttonN">
+                <Property key="Caption" value="N"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 570 100 30" name="buttonO">
+                <Property key="Caption" value="O"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 610 100 30" name="buttonP">
+                <Property key="Caption" value="P"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 650 100 30" name="buttonQ">
+                <Property key="Caption" value="Q"/>
+            </Widget>
+            <Widget type="Button" skin="Button" position="10 690 100 30" name="buttonR">
+                <Property key="Caption" value="R"/>
+            </Widget>
+        </Widget>
+
+        <!-- Contrôles directionnels -->
+        <Widget type="Button" skin="Button" position="600 200 80 80" name="buttonUp">
+            <Property key="Caption" value="Up"/>
+        </Widget>
+        <Widget type="Button" skin="Button" position="500 300 80 80" name="buttonLeft">
+            <Property key="Caption" value="Left"/>
+        </Widget>
+        <Widget type="Button" skin="Button" position="700 300 80 80" name="buttonRight">
+            <Property key="Caption" value="Right"/>
+        </Widget>
+        <Widget type="Button" skin="Button" position="600 400 80 80" name="buttonDown">
+            <Property key="Caption" value="Down"/>
+        </Widget>
+
+        <!-- Contrôles de vitesse -->
+        <Widget type="TextBox" skin="TextBox" position="550 500 200 30" name="speedLabel">
+            <Property key="Caption" value="Vitesse:"/>
+            <Property key="FontHeight" value="18"/>
+            <Property key="TextColour" value="0.9 0.9 0.9"/>
+        </Widget>
+        <Widget type="Button" skin="Button" position="550 540 80 40" name="buttonSpeedUp">
+            <Property key="Caption" value="+"/>
+        </Widget>
+        <Widget type="Button" skin="Button" position="670 540 80 40" name="buttonSpeedDown">
+            <Property key="Caption" value="-"/>
+        </Widget>
+
+        <!-- Boutons de navigation -->
+        <Widget type="Button" skin="Button" position="20 620 150 50" name="buttonBack">
+            <Property key="Caption" value="Retour"/>
+        </Widget>
+        <Widget type="Button" skin="Button" position="830 620 150 50" name="buttonContinue">
+            <Property key="Caption" value="Continuer"/>
+        </Widget>
+    </Widget>
+    <CodeGeneratorSettings/>
+</MyGUI>
